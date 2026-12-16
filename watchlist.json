@@ -1,0 +1,23 @@
+{
+  "_note": "Item IDs collected hourly with item market listings. Edit freely.",
+  "items": {
+    "532": "Can of Red Cow", "533": "Can of Taurine Elite", "530": "Can of Munster",
+    "985": "Can of Goose Juice", "986": "Can of Damp Valley", "987": "Can of Crocozade",
+    "555": "Can of X-MASS", "553": "Can of Santa Shooters", "554": "Can of Rockstar Rudolph",
+    "984": "Bottle of Moonshine", "873": "Bottle of Green Stout", "817": "Six-Pack of Alcohol",
+    "815": "Keg of Beer", "550": "Bottle of Kandy Kane", "552": "Bottle of Mistletoe Madness",
+    "638": "Bottle of Christmas Cocktail", "531": "Bottle of Pumpkin Brew", "542": "Bottle of Wicked Witch",
+    "551": "Bottle of Minty Mayhem", "541": "Bottle of Stinky Swamp Punch",
+    "151": "Pixie Sticks", "586": "Jawbreaker", "587": "Bag of Sherbet", "1039": "Bag of Humbugs",
+    "529": "Bag of Chocolate Truffles", "528": "Bag of Tootsie Rolls", "527": "Bag of Candy Kisses",
+    "634": "Bag of Bloody Eyeballs", "1028": "Birthday Cupcake", "1312": "Chocolate Egg",
+    "367": "Feathery Hotel Coupon", "370": "Drug Pack", "870": "Love Juice", "361": "Neumune Tablet",
+    "463": "Epinephrine", "464": "Melatonin", "814": "Tyrosine", "365": "Box of Medical Supplies",
+    "734": "Blood Bag : B+", "733": "Blood Bag : A-", "739": "Blood Bag : O-", "368": "Lawyer's Business Card",
+    "565": "High-Speed Drive", "1548": "Resupply Box", "1351": "Flashlight", "1363": "Ipecac Syrup",
+    "1203": "Lockpicks", "1202": "Window Breaker", "1380": "RF Detector", "579": "Wireless Dongle",
+    "576": "Chloroform", "578": "Duct Tape", "633": "Latex Gloves", "979": "Paint Mask", "1314": "Embosser",
+    "1083": "Clutch", "1082": "Zip Wallet", "1081": "Coin Purse", "1078": "Old Wallet", "1080": "Billfold",
+    "1125": "Card Skimmer", "1303": "Computer Fan"
+  }
+}
